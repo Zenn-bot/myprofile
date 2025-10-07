@@ -1,6 +1,6 @@
 import React from "react";
 import { motion } from "framer-motion";
-import Portfolio from "../assets/portfolio.png";
+import Portfolio from "../assets/Portfolio.png";
 
 const projects = [
   {

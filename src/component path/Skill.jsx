@@ -3,7 +3,7 @@ import html from "../assets/html.png";
 import css from "../assets/css.png";
 import js from "../assets/Javascript.png";
 import star from "../assets/star.png";
-import React from "../assets/react.png";
+import React from "../assets/React.png";
 import Tailwind from "../assets/Tailwind.png";
 import Bootstrap from "../assets/Bootstrap.png";
 import Node from "../assets/node.png";
